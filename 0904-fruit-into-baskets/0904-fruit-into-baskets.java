@@ -1,11 +1,11 @@
 class Solution {
     public int totalFruit(int[] fruits) {
-        int ans = 0,left = 0,n=fruits.length;
+        int ans = 0,left = 0,n=fruits.length,k=2;
         HashMap<Integer,Integer> map = new HashMap<>();
 
         for(int right=0;right<n;right++){
             map.put(fruits[right],map.getOrDefault(fruits[right],0)+1);
-            while(map.size()>2){
+            while(map.size()>k){
                 map.put(fruits[left],map.get(fruits[left])-1);
                 if(map.get(fruits[left])==0){
                     map.remove(fruits[left]);
