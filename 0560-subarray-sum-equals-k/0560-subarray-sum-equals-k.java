@@ -6,7 +6,7 @@ class Solution {
 
         for (int n:nums){
             prefixSum+=n;
-            if(map.containsKey(prefixSum-k)){
+            if(map.containsKey(prefixSum-k)){ // prefixSum - k gives exact no of subarrays we can calculate 
                 count+=map.get(prefixSum-k);
             }
             map.put(prefixSum,map.getOrDefault(prefixSum,0)+1);
