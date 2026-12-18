@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1314-matrix-block-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1314-matrix-block-sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1389-create-target-array-in-the-given-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
+| [1314-matrix-block-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1732-find-the-highest-altitude) |
 | [1854-maximum-population-year](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1854-maximum-population-year) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0832-flipping-an-image](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0867-transpose-matrix) |
+| [1314-matrix-block-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1314-matrix-block-sum) |
 | [1572-matrix-diagonal-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1672-richest-customer-wealth) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
