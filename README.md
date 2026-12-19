@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0523-continuous-subarray-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0989-add-to-array-form-of-integer](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0989-add-to-array-form-of-integer) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0485-max-consecutive-ones) |
+| [0523-continuous-subarray-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0713-subarray-product-less-than-k) |
 | [0832-flipping-an-image](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0832-flipping-an-image) |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0238-product-of-array-except-self) |
+| [0523-continuous-subarray-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0523-continuous-subarray-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0992-subarrays-with-k-different-integers) |
@@ -179,4 +183,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0239-sliding-window-maximum) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
