@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1732-find-the-highest-altitude) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1773-count-items-matching-a-rule](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1773-count-items-matching-a-rule) |
 | [1854-maximum-population-year](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1854-maximum-population-year) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/0918-maximum-sum-circular-subarray) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Nandan-Mishra/Data-Structures-And-Algorithms/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Stack
 |  |
 | ------- |
