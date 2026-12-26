@@ -7,7 +7,7 @@ class Solution {
         );
     }
     public int maxSumSubarray(int[] nums){
-        int maxSum = Integer.MIN_VALUE, currSum = 0;
+        int maxSum = nums[0], currSum = 0;
         for(int num : nums){
             currSum +=num;
             maxSum = Math.max(maxSum,currSum);
@@ -20,7 +20,7 @@ class Solution {
     }
 
     public int minSumSubarray (int[] nums){
-        int minSum = Integer.MAX_VALUE, currSum = 0;
+        int minSum = nums[0], currSum = 0;
         for(int num : nums){
             currSum +=num;
             minSum = Math.min(minSum,currSum);
