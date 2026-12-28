@@ -1,6 +1,6 @@
 class Solution {
     public String longestPalindrome(String s) {
-        int n = s.length()-1;
+        int n = s.length();
         int start = 0, end = 0;
         for(int i=0;i<n;i++){
             int oddLen = expand(s,i,i);
