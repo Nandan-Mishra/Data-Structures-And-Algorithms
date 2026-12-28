@@ -9,7 +9,7 @@ class Solution {
 
             if(finalLen >(end - start)){
                 start = i - (finalLen-1)/2;
-                end = i + (finalLen/2);
+                end = i + finalLen/2;
             }
         }
         return s.substring(start,end+1);
