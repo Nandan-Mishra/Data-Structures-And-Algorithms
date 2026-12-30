@@ -1,9 +1,9 @@
 class Solution { // Sliding window O(n) Approach 
     public int lengthOfLongestSubstring(String s) {
         Map<Character,Integer> map = new HashMap<>();
-        int left = 0, maxLen = 0;
+        int left = 0, maxLen = 0, n = s.length();
 
-        for(int right=0;right<s.length();right++){
+        for(int right=0;right<n;right++){
             char ch = s.charAt(right);
 
             if(map.containsKey(ch)){
@@ -19,9 +19,9 @@ class Solution { // Sliding window O(n) Approach
 /*class Solution { //Sliding window 2(n) approach 
     public int lengthOfLongestSubstring(String s) {
         Map<Character,Integer> map = new HashMap<>();
-        int left = 0, maxLen = 0;
+        int left = 0, maxLen = 0, n = s.length();
 
-        for(int right=0;right<s.length();right++){
+        for(int right=0;right<n;right++){
             char ch = s.charAt(right);
             map.put(ch,map.getOrDefault(ch,0)+1);
 
